@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pygments-gle"
+version = "0.1.0"
+description = "Pygments syntax highlighting lexer for the GLE (Graphics Layout Engine) scripting language"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Vincent LaBella"}]
+keywords = ["pygments", "gle", "graphics layout engine", "syntax highlighting", "mkdocs"]
+dependencies = ["Pygments>=2.15"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Plugins",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: General",
+]
+
+[project.entry-points."pygments.lexers"]
+gle = "pygments_gle.lexer:GLELexer"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

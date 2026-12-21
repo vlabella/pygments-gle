@@ -1,0 +1,8 @@
+! GLE token test
+size 18 14
+x = -2.5
+name$ = "GLE"
+begin graph
+let d1 = sin(x) from -5 to 5 nsteps 100
+d1 line color GREEN
+end graph

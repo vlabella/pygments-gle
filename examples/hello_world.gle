@@ -1,0 +1,9 @@
+! Simple GLE example
+size 10 10
+set font ss
+set hei 1.0
+amove 1 1
+box 2 3 fill blue
+amove 5 5
+circle 1.25 fill orange
+write "Hello World"

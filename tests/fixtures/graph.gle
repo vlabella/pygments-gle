@@ -1,0 +1,4 @@
+begin graph
+let d1 = 3*x^2 from -5 to 5 nsteps 100
+d1 line color red
+end graph

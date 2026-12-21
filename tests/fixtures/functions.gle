@@ -1,0 +1,4 @@
+sub myfunc x
+return sin(x) + cos(x)
+end sub
+x = myfunc(2.5)

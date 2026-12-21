@@ -1,0 +1,9 @@
+! Plot a mathematical function
+size 10 10
+begin graph
+  scale auto
+  let d1 = 3*x^2+x^3 from -5 to 5 nsteps 1000
+  d1 line color GREEN lwidth 0.05 key "3x^2+x^3"
+  xtitle "x"
+  ytitle "y"
+end graph
